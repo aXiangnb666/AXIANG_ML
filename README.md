@@ -8,13 +8,24 @@
 
 ## 仓库内容
 
+```
+AXIANG_ML/
+├── README.md
+├── submission/
+│   └── QHM5703_miniproject_final.ipynb   # 最终提交版（推荐阅读）
+├── drafts/
+│   ├── QHM5703_miniproject_submission_2526.ipynb   # 前一版提交稿
+│   └── 1.ipynb                                     # 初稿
+└── coursework/
+    └── MLEnd_2025_Starter_kit.ipynb      # 课程提供的起始代码（非本人编写）
+```
+
 | 文件 | 说明 |
 |---|---|
-| `QHM5703_miniproject_submission_2526 (1).ipynb` | **最终提交版** mini-project：哼唱/吹哨音频 → 歌曲名识别（Random Forest 为主，含 SVM 对比） |
-| `QHM5703_miniproject_submission_2526.ipynb` | 前一版提交稿（含 RF 与单模型分析） |
-| `1.ipynb` | 初稿版本 |
-| `MLEnd_2025_Starter_kit.ipynb` | 课程提供的起始代码：数据下载、解包与音频特征提取工具 |
-| `README.md` | 本说明 |
+| `submission/QHM5703_miniproject_final.ipynb` | **最终提交版** mini-project：哼唱/吹哨音频 → 歌曲名识别（Random Forest 为主，含 SVM 对比） |
+| `drafts/QHM5703_miniproject_submission_2526.ipynb` | 前一版提交稿（含 RF 与单模型分析） |
+| `drafts/1.ipynb` | 初稿版本 |
+| `coursework/MLEnd_2025_Starter_kit.ipynb` | 课程提供的起始代码：数据下载、解包与音频特征提取工具 |
 
 ## 项目简介
 
@@ -79,4 +90,4 @@ pip install librosa spkit scikit-learn pandas numpy matplotlib seaborn tqdm
 ## 说明
 
 - 本仓库为课程作业，仅用于学习与展示。
-- `MLEnd_2025_Starter_kit.ipynb` 为课程提供的起始代码，非本人编写；其余三个 Notebook 为本人提交稿。
+- `coursework/MLEnd_2025_Starter_kit.ipynb` 为课程提供的起始代码，非本人编写；`submission/` 与 `drafts/` 下三个 Notebook 为本人提交稿。
